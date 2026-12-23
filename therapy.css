@@ -23,6 +23,9 @@ em{display:block;font-style:normal}
 .hero-top p{margin:26px auto 30px;max-width:600px;font-size:clamp(17px,1.3vw,21px);line-height:1.55;letter-spacing:-.018em;text-wrap:balance}
 .cta-primary{margin:auto;box-shadow:0 4px 15px #112d4015}
 .down{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);justify-content:center;border-radius:100%;width:46px;height:46px;color:white;border:1px solid #ffffffbf;background:#102e4045;backdrop-filter:blur(8px)}
+.split-section{position:relative;padding-bottom:clamp(112px,9vw,156px)}
+.split-section .down{background:var(--ink);border-color:transparent}
+.split-section .down:is(:hover,:focus-visible){background:#23516a}
 .down:hover{background:var(--ink)}
 .hero-credentials{justify-content:space-evenly;gap:24px;padding:38px 5vw;background:var(--ink);color:white}
 .credential-badge{gap:16px;letter-spacing:-.025em;font-size:clamp(15px,1.3vw,22px)}
